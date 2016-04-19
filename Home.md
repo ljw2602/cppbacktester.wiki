@@ -2,7 +2,7 @@ Welcome to the cppbacktester wiki!
 
 ### Introduction
 - This is trading algorithm backtesting platform written in C++
-- This is based on Hudson
+- This is based(?) on Hudson (Hudson link)
 
 ### Features
 - Incorporate action (split, dividend) data (Datareader link)
